@@ -1,0 +1,20 @@
+**“Create a mobile-friendly web app called ‘Healthy Street’ where users can access healthy Indian street-style recipes that taste like restaurant food.
+Add the following features:
+
+Users get access to 1 free recipe as a trial, then must pay ₹199/month to unlock daily premium recipes.
+
+Recipes should be AI-generated daily (1–2/day) and include ingredients, steps, health benefits, and an image placeholder.
+
+Include affiliate product links for ingredients (like oats, olive oil, etc.).
+
+Users can log in, view their saved recipes, and manage subscriptions.
+
+Add payment integration via Stripe or Razorpay.
+
+Email subscribed users 1 recipe daily.
+
+Add an admin panel for me to manually add/edit/delete recipes.
+
+Design should be clean, colorful, and mobile-first.
+
+Everything should be automated. I want to manage it with zero code.”**
